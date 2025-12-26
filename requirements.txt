@@ -1,0 +1,12 @@
+asgiref==3.9.0
+# Django==5.2.4
+# mysqlclient==2.2.7
+# pip install mysqlclient --no-binary=mysqlclient
+pymysql==1.1.1
+# sqlparse==0.5.3
+# tzdata==2024.1
+python-dotenv==1.0.1
+django-environ==0.11.2
+# Faker>=19.0.0,<20.0.0
+django-crontab==0.7.1
+cryptography==2.0.0
